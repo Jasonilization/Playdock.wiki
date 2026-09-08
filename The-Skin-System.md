@@ -38,20 +38,18 @@ markup as Grid, just without the topbar/search field around it
 `skins.js`) - both the full Grid page and every embedded fragment call the same functions, so
 there's never a second, drifting copy of what a card looks like.
 
-## How the other four layouts are rendered
+## How the other layouts are rendered
 
-Shelves, Sidebar, List, and Carousel are real native SwiftUI
+Shelves, Sidebar, Carousel, and Spotlight's own hero/sidebar chrome are real native SwiftUI
 (`Sources/ExeDock/Views/LibraryLayouts.swift`), reading the same `PlaydockSkin` tokens (accent
 color, corner radius, font, border weight) through `cardSurface()`/`tileSurface()`
 (`Sources/ExeDock/Support/DesignSystem.swift`) and `SkinBackground`
 (`Sources/ExeDock/Support/SkinBackgrounds.swift`) for the per-skin background treatment. Every
 skin's real `.art` filter/overlay (Terminal's scanning CRT lines, Brutalist/Pixel's saturation
-bump, Glass's bottom gradient scrim) is ported too, via `skinArtTreatment()`, so a game's own
-artwork gets the same treatment here as it does in Grid.
-
-Glass renders through Apple's real Liquid Glass material (`glassEffect(_:in:)`) on macOS 26 and
-newer, falling back to a manual translucent-material blend on any older system this app still
-supports - see `CardSurface`/`TileSurface`'s own `glassSurface(shape:)` helper.
+bump) is ported too, via `skinArtTreatment()`, so a game's own artwork gets the same treatment here
+as it does in Grid. (Steam-style's poster grid and Spotlight's own "Also In Your Collection"
+section are the embedded `WKWebView` fragment covered above, not native - only their surrounding
+chrome is.)
 
 ## Per-game accent tint
 
