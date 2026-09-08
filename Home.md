@@ -9,7 +9,7 @@ this wiki is for anyone digging into how it actually works.
 
 - **[Architecture](Architecture)** - how the app is put together: the setup flow, the bottle model,
   how a launch actually happens.
-- **[The Skin System](The-Skin-System)** - how the 7 visual skins and 7 library layouts work, and
+- **[The Skin System](The-Skin-System)** - how the 6 visual skins and 6 library layouts work, and
   where to look if you want to add or tweak one.
 
 ## Quick links
