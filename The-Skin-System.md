@@ -3,13 +3,13 @@
 Playdock's library has two independent axes, both changeable in Settings → Library Look (or the
 first-launch setup wizard):
 
-- **Layout** (`LibraryLayoutStyle`) - the *structure*: Grid, Shelves, Sidebar, List, Steam-style,
+- **Layout** (`LibraryLayoutStyle`) - the *structure*: Grid, Shelves, Sidebar, Steam-style,
   Carousel, Spotlight. Real, distinct navigation models researched against actual apps (PS5/Xbox
   home screens, Music.app, Playnite, Apple TV, Steam's own current library), not the same grid
-  reskinned seven times.
-- **Skin** (`PlaydockSkin`) - the *look*: 7 real visual identities (Luxury, Glass, Brutalist,
-  Terminal, Soft, Pixel, Minimal), each ported from its own real HTML/CSS mockup rather than an
-  approximation of it.
+  reskinned six times.
+- **Skin** (`PlaydockSkin`) - the *look*: 6 real visual identities (Luxury, Brutalist, Terminal,
+  Soft, Pixel, Minimal), each ported from its own real HTML/CSS mockup rather than an approximation
+  of it.
 
 Any layout can be paired with any skin.
 
